@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#ffb6c1,#ffd6e7);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  animation: fade 2s;
+}
+
+h1 {
+  font-size: 45px;
+  color: #ff3366;
+}
+
+p {
+  font-size: 20px;
+}
+
+.bouquet {
+  font-size: 100px;
+  animation: float 2s infinite alternate;
+}
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #ff3366;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+@keyframes float {
+  from {transform: translateY(0);}
+  to {transform: translateY(-20px);}
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
